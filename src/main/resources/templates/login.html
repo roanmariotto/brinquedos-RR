@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login - Brinquedos Esportivos RR</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    .login-box {
+        background: #fff;
+        border-radius: 15px;
+        padding: 40px;
+        width: 380px;
+        box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+    }
+    .login-box h2 {
+        text-align: center;
+        color: #333;
+        margin-bottom: 10px;
+    }
+    .login-box .subtitle {
+        text-align: center;
+        color: #888;
+        font-size: 0.9em;
+        margin-bottom: 30px;
+    }
+    .form-group {
+        margin-bottom: 20px;
+    }
+    .form-group label {
+        display: block;
+        margin-bottom: 5px;
+        color: #555;
+        font-weight: 600;
+    }
+    .form-group input {
+        width: 100%;
+        padding: 12px;
+        border: 2px solid #ddd;
+        border-radius: 8px;
+        font-size: 1em;
+        transition: border-color 0.3s;
+    }
+    .form-group input:focus {
+        outline: none;
+        border-color: #667eea;
+    }
+    .btn-submit {
+        width: 100%;
+        padding: 12px;
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        color: #fff;
+        border: none;
+        border-radius: 8px;
+        font-size: 1.1em;
+        font-weight: bold;
+        cursor: pointer;
+        transition: opacity 0.2s;
+    }
+    .btn-submit:hover { opacity: 0.9; }
+    .error-msg {
+        background: #ffe0e0;
+        color: #c00;
+        padding: 10px;
+        border-radius: 8px;
+        text-align: center;
+        margin-bottom: 20px;
+        font-size: 0.9em;
+    }
+    .logout-msg {
+        background: #e0ffe0;
+        color: #060;
+        padding: 10px;
+        border-radius: 8px;
+        text-align: center;
+        margin-bottom: 20px;
+        font-size: 0.9em;
+    }
+    .back-link {
+        display: block;
+        text-align: center;
+        margin-top: 20px;
+        color: #667eea;
+        text-decoration: none;
+    }
+    .credentials {
+        margin-top: 20px;
+        padding: 15px;
+        background: #f8f9fa;
+        border-radius: 8px;
+        font-size: 0.85em;
+        color: #666;
+    }
+    .credentials strong { color: #333; }
+  </style>
+</head>
+<body>
+<div class="login-box">
+  <h2>Login</h2>
+  <p class="subtitle">Brinquedos Esportivos RR</p>
+
+  <div th:if="${param.error}" class="error-msg">
+    Usuario ou senha invalidos!
+  </div>
+
+  <div th:if="${param.logout}" class="logout-msg">
+    Voce saiu com sucesso!
+  </div>
+
+  <form th:action="@{/login}" method="post">
+    <div class="form-group">
+      <label for="username">Usuario</label>
+      <input type="text" id="username" name="username" placeholder="Digite seu usuario" required>
+    </div>
+    <div class="form-group">
+      <label for="password">Senha</label>
+      <input type="password" id="password" name="password" placeholder="Digite sua senha" required>
+    </div>
+    <button type="submit" class="btn-submit">Entrar</button>
+  </form>
+
+  <a href="/" class="back-link">Voltar para a pagina inicial</a>
+
+  <div class="credentials">
+    <strong>Credenciais de teste:</strong><br>
+    User: <code>user</code> / <code>user123</code><br>
+    Admin: <code>admin</code> / <code>admin123</code>
+  </div>
+</div>
+</body>
+</html>
