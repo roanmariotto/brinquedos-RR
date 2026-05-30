@@ -159,6 +159,33 @@ Todos os testes foram realizados com Postman usando autenticação Basic Auth (a
 
 ---
 
-## 👨‍💻 Autor
+## Autor
 
 **Roan Mariotto** - [@roanmariotto](https://github.com/roanmariotto)
+
+
+
+
+
+## Prints capturados
+
+
+<img width="1290" height="726" alt="Captura de Tela 2026-05-28 às 10 54 24" src="https://github.com/user-attachments/assets/61157c60-91e6-428d-8bbc-b87d3ff339a1" />
+
+## Testes no postman 
+
+<img width="1164" height="871" alt="Captura de Tela 2026-05-30 às 15 21 08" src="https://github.com/user-attachments/assets/733f125f-de53-4ad7-9208-17bd18d0286c" />
+
+<img width="1164" height="836" alt="Captura de Tela 2026-05-30 às 15 22 41" src="https://github.com/user-attachments/assets/fbcb156f-d3da-4376-825d-d4366e064f6a" />
+
+<img width="1164" height="790" alt="Captura de Tela 2026-05-30 às 15 23 46" src="https://github.com/user-attachments/assets/c3777819-8717-433d-95f6-e0c21292b80e" />
+
+<img width="1155" height="646" alt="Captura de Tela 2026-05-30 às 15 24 51" src="https://github.com/user-attachments/assets/0418dc84-d0e5-47b4-be12-661efe931e17" />
+
+
+
+
+
+
+
+
