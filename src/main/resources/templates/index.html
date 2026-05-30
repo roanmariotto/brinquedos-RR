@@ -1,10 +1,118 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR" xmlns:th="http://www.thymeleaf.org">
 <head>
     <meta charset="UTF-8">
-    <title>Title</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brinquedos Esportivos RR</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .container {
+            text-align: center;
+            color: #fff;
+            max-width: 600px;
+            padding: 20px;
+        }
+        .logo {
+            font-size: 3em;
+            margin-bottom: 10px;
+        }
+        .container h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+        .container .subtitle {
+            font-size: 1.2em;
+            opacity: 0.9;
+            margin-bottom: 40px;
+        }
+        .card {
+            background: rgba(255,255,255,0.15);
+            backdrop-filter: blur(10px);
+            border-radius: 15px;
+            padding: 30px;
+            margin-bottom: 30px;
+        }
+        .card p {
+            font-size: 1em;
+            line-height: 1.6;
+            opacity: 0.95;
+        }
+        .btn-login {
+            display: inline-block;
+            padding: 15px 50px;
+            background: #fff;
+            color: #667eea;
+            text-decoration: none;
+            border-radius: 30px;
+            font-size: 1.2em;
+            font-weight: bold;
+            transition: transform 0.2s, box-shadow 0.2s;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+        }
+        .btn-login:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 30px rgba(0,0,0,0.3);
+        }
+        .features {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 15px;
+            margin-bottom: 30px;
+        }
+        .feature {
+            background: rgba(255,255,255,0.1);
+            border-radius: 10px;
+            padding: 20px 15px;
+        }
+        .feature .icon { font-size: 2em; margin-bottom: 8px; }
+        .feature h3 { font-size: 0.95em; margin-bottom: 5px; }
+        .feature p { font-size: 0.8em; opacity: 0.8; }
+        .footer {
+            margin-top: 30px;
+            font-size: 0.85em;
+            opacity: 0.7;
+        }
+    </style>
 </head>
 <body>
+<div class="container">
+    <div class="logo">⚽</div>
+    <h1>Brinquedos Esportivos RR</h1>
+    <p class="subtitle">Sistema de gerenciamento de brinquedos esportivos</p>
 
+    <div class="card">
+        <p>Plataforma completa para cadastro, consulta, atualizacao e remocao de brinquedos esportivos. API REST com CRUD completo, banco de dados H2 e interface segura com Spring Security.</p>
+    </div>
+
+    <div class="features">
+        <div class="feature">
+            <div class="icon">📦</div>
+            <h3>CRUD Completo</h3>
+            <p>GET, POST, PUT e DELETE</p>
+        </div>
+        <div class="feature">
+            <div class="icon">🔒</div>
+            <h3>Seguranca</h3>
+            <p>Spring Security com perfis</p>
+        </div>
+        <div class="feature">
+            <div class="icon">🗄️</div>
+            <h3>Banco H2</h3>
+            <p>Persistencia em memoria</p>
+        </div>
+    </div>
+
+    <a th:href="@{/login}" class="btn-login">Acessar o Sistema</a>
+
+    <p class="footer">AC04 - Programacao Orientada a Objetos | Spring Boot + Thymeleaf + JPA</p>
+</div>
 </body>
 </html>

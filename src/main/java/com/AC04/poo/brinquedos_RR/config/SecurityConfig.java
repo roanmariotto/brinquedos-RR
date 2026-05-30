@@ -62,9 +62,12 @@ public class SecurityConfig {
         http
                 .authorizeHttpRequests(auth -> auth
                         .requestMatchers("/", "/css/**", "/js/**", "/images/**").permitAll()
+                        .requestMatchers("/h2-console/**").permitAll()
                         .requestMatchers("/painel").hasAnyRole("USER", "ADMIN")
                         .anyRequest().authenticated()
                 )
+                .csrf(csrf -> csrf.ignoringRequestMatchers("/h2-console/**"))
+                .headers(headers -> headers.frameOptions(frame -> frame.disable()))
                 .formLogin(form -> form
                         .loginPage("/login")
                         .defaultSuccessUrl("/painel", true)
@@ -77,5 +80,4 @@ public class SecurityConfig {
 
         return http.build();
     }
-
 }
