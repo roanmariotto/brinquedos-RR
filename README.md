@@ -159,10 +159,11 @@ Todos os testes foram realizados com Postman usando autenticação Basic Auth (a
 
 ---
 
-## Autor
+## Autores
 
 **Roan Mariotto** - [@roanmariotto](https://github.com/roanmariotto)
 
+**Rafael Pascarelli - 
 
 
 
